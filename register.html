@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+
+    <title>Student Registration | EduSpark Academy</title>
+
+    <meta name="description"
+        content="Register for professional courses at EduSpark Academy.">
+
+    <meta name="keywords"
+        content="Student Registration, EduSpark Academy, Admission, Courses">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+            <h2>EduSpark Academy</h2>
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="courses.html">Courses</a></li>
+
+                <li><a href="timetable.html">Timetable</a></li>
+
+                <li><a href="announcements.html">Announcements</a></li>
+
+                <li><a href="studymaterial.html">Study Materials</a></li>
+
+                <li><a href="gallery.html">Gallery</a></li>
+
+                <li><a href="register.html" class="active">Register</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Registration Form -->
+
+    <section>
+
+        <h1>Student Registration</h1>
+
+        <p style="text-align:center; max-width:800px; margin:auto;">
+
+            Complete the registration form below to enroll in your preferred
+            course at EduSpark Academy.
+
+        </p>
+
+        <br>
+
+        <form id="registrationForm">
+
+            <label>Full Name</label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required>
+
+            <label>Email Address</label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required>
+
+            <label>Mobile Number</label>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your mobile number"
+                pattern="[0-9]{10}"
+                required>
+
+            <label>Select Course</label>
+
+            <select id="course" required>
+
+                <option value="">-- Select Course --</option>
+
+                <option>Web Development</option>
+
+                <option>Python Programming</option>
+
+                <option>Java Programming</option>
+
+                <option>Data Science</option>
+
+                <option>Artificial Intelligence</option>
+
+                <option>Digital Marketing</option>
+
+            </select>
+
+            <label>Address</label>
+
+            <textarea
+                id="address"
+                rows="4"
+                placeholder="Enter your address"
+                required></textarea>
+
+            <button type="submit">
+
+                Register Now
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Benefits -->
+
+    <section>
+
+        <h2>Why Register With Us?</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Experienced Faculty</h3>
+
+                <p>
+                    Learn from qualified and experienced teachers.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Practical Learning</h3>
+
+                <p>
+                    Gain hands-on experience through projects and labs.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Placement Support</h3>
+
+                <p>
+                    Get career guidance and interview preparation.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 EduSpark Academy | All Rights Reserved
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
